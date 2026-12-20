@@ -1,0 +1,11 @@
+$kind: http-request
+name: Not found -> 404
+url: "{{baseUrl}}/api/students/9999"
+method: GET
+headers:
+  Content-Type: application/json
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 4000

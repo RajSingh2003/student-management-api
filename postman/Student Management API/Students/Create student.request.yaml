@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/api/students"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "firstName": "Asha",
+      "lastName": "Patil",
+      "email": "asha.patil@example.com",
+      "rollNumber": "CS101",
+      "course": "Computer Science",
+      "age": 20
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 1000

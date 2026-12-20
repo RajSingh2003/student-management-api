@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/api/students/1"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "course": "Information Technology",
+      "age": 21
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+order: 4000

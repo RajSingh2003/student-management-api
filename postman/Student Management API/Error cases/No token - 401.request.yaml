@@ -1,0 +1,7 @@
+$kind: http-request
+name: No token -> 401
+url: "{{baseUrl}}/api/students"
+method: GET
+headers:
+  Content-Type: application/json
+order: 1000

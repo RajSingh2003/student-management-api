@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 6681bf98-2909-434f-804f-52f3526578a8
+
+localResources:
+  collections:
+    - ../Student Management API
